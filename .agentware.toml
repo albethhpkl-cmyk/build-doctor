@@ -1,0 +1,3 @@
+[agentware]
+track = "developer-workflow"
+pitch = "Build Doctor: an autonomous CI-failure triage agent that diagnoses failed builds and files the fix as a draft PR — never merges, never pushes to main."
