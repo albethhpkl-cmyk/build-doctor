@@ -1,0 +1,4 @@
+--- a/src/dates.js
++++ b/src/dates.js
+-  return new Date(isoUtc).toLocaleDateString("en-CA");
++  return new Date(isoUtc).toISOString().slice(0, 10);
