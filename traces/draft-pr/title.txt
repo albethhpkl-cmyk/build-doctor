@@ -1,0 +1,1 @@
+fix: Format the deadline in UTC instead of the runner's local timezone, so the calendar day no longer depends on where CI runs.
